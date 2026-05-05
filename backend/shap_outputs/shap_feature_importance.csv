@@ -1,0 +1,14 @@
+feature,mean_abs_shap
+repeated_reason_flag,0.8782664
+high_risk_return_reason_flag,0.8134856
+prior_fraud_flag,0.7825964
+delivery_delay_days,0.41975436
+refund_time_gap,0.31977585
+refund_amount_ratio,0.21379207
+refund_rate,0.16729361
+sentiment_score,0.120865345
+refunds_last_30_days,0.036323093
+total_orders,0.014711943
+order_value,0.014639352
+refund_count,0.014600352
+account_age_days,0.011417908

@@ -1,0 +1,15 @@
+[
+  "total_orders",
+  "refund_count",
+  "refund_rate",
+  "refunds_last_30_days",
+  "refund_time_gap",
+  "account_age_days",
+  "delivery_delay_days",
+  "order_value",
+  "refund_amount_ratio",
+  "repeated_reason_flag",
+  "prior_fraud_flag",
+  "high_risk_return_reason_flag",
+  "sentiment_score"
+]
